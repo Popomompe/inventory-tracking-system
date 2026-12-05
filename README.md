@@ -42,3 +42,13 @@ Status        = Out of stock if stock <= 0
 - Planning a spreadsheet as a small system with inputs, calculations, and outputs
 - Linking sheets with formulas instead of typing numbers
 - Stopping bad data with validation rules
+
+## Dashboard Preview
+Below is a preview of the Excel inventory dashboard showing stock values and automatic reorder alerts:
+<img width="1920" height="1080" alt="Screenshot (204)" src="https://github.com/user-attachments/assets/9d6be1b7-572c-4e30-b245-fc2c8600d81c" />
+<img width="1920" height="1080" alt="Screenshot (203)" src="https://github.com/user-attachments/assets/0c0b48f1-eeba-4e57-8519-6c0cb3acdef8" />
+<img width="1920" height="1080" alt="Screenshot (202)" src="https://github.com/user-attachments/assets/f0b912fa-13b5-482c-9166-14b0348d156b" />
+<img width="1920" height="1080" alt="Screenshot (201)" src="https://github.com/user-attachments/assets/43256efd-d6aa-4dc7-af4d-9e360ca84e93" />
+
+
+
